@@ -17,7 +17,7 @@ Permite al usuario ingresar a la aplicación utilizando sus credenciales.
 ### 🏠 Pantalla Principal
 Luego de iniciar sesión, el usuario accede a la vista principal, donde puede navegar por las funciones principales de la app.
 
-![Pantalla Principal](imgs/home.jpg)
+![Pantalla Principal](imgs/home.png)
 
 ---
 
@@ -31,11 +31,11 @@ Desde la pantalla principal, el usuario puede ingresar al menú donde se muestra
 ### 📄 Detalle del Plato
 Al seleccionar un plato del menú, se despliega una pantalla con los detalles del producto, su descripción y precio.
 
-![Pantalla de Detalles](imgs/detail.jpg)
+![Pantalla de Detalles](imgs/detail.png)
 
 ---
 
 ### 👤 Perfil / Pedido del Usuario
 El segundo botón de la pantalla principal lleva al usuario a una sección donde puede visualizar su pedido o información personal.
 
-![Pantalla de Perfil / Pedido](imgs/profile.jpg)
+![Pantalla de Perfil / Pedido](imgs/profile.png)
